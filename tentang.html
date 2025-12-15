@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bimbel Ayo Belajar</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="image/newlogo.jpg" alt="Logo Bimbel Ayo Belajar" width="50" height="50"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tentang.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- PROFIL (DI TENGAH) -->
+    <section id="profil" class="section-card center-text">
+      <h2>Profil Usaha Kami</h2>
+      <p>
+        Selamat datang di <strong>Bimbel Ayo Belajar</strong>, tempat belajar yang nyaman, terarah, 
+        dan didukung oleh tutor berpengalaman untuk tingkat TK, SD, SMP, dan SMA.
+      </p>
+    </section>
+
+    <!-- VISI & MISI (JUDUL DI TENGAH) -->
+    <section id="visi-misi" class="section-card">
+      <h3>Visi Bimbel Ayo Belajar</h3>
+      <p>
+        Menjadi lembaga bimbingan belajar yang mendampingi siswa TK, SD, SMP, dan SMA
+        agar lebih percaya diri, mandiri, dan berprestasi di sekolah.
+      </p>
+
+      <h3>Misi Bimbel Ayo Belajar</h3>
+      <ul>
+        <li>Membantu siswa memahami materi pelajaran dengan cara yang sederhana dan mudah dipahami.</li>
+        <li>Menciptakan suasana belajar yang nyaman, ramah, dan menyenangkan.</li>
+        <li>Bekerja sama dengan orang tua melalui evaluasi dan laporan perkembangan belajar siswa.</li>
+      </ul>
+    </section>
+
+    <!-- LAYANAN & METODE: 2 KOTAK SAMPINGAN -->
+    <section id="layanan-metode" class="two-column">
+      <!-- KIRI: BIRU, FONT PUTIH -->
+      <section id="layanan-unggulan" class="section-card card-blue">
+        <h3>Layanan Unggulan:</h3>
+        <ul>
+          <li>Privat TK B (Calistung)</li>
+          <li>Reguler SD (Semua Mapel)</li>
+          <li>Home Visit SMP (Semua Mapel)</li>
+          <li>Privat SMA (Semua Mapel)</li>
+        </ul>
+      </section>
+
+      <!-- KANAN: PUTIH -->
+      <section id="metode-pembelajaran" class="section-card card-white">
+        <h3>Metode Pembelajaran:</h3>
+        <ol>
+          <li>Pengajaran tatap muka langsung</li>
+          <li>Pendekatan personal dan interaktif</li>
+          <li>Evaluasi rutin dan laporan perkembangan</li>
+        </ol>
+      </section>
+    </section>
+
+    <!-- INFO SINGKAT & JAM: 2 KOTAK SAMPINGAN -->
+    <section id="info-jam" class="two-column">
+      <!-- KIRI: PUTIH -->
+      <section id="info-singkat" class="section-card card-white">
+        <h3>Info Singkat Bimbel</h3>
+        <ul>
+          <li><strong>Jenjang:</strong> TK, SD, SMP, dan SMA</li>
+          <li><strong>Sistem belajar:</strong> Privat, reguler kelas kecil, dan home visit.</li>
+          <li><strong>Fokus:</strong> Pendalaman materi sekolah dan persiapan ulangan/ujian.</li>
+        </ul>
+      </section>
+
+      <!-- KANAbanN: BIRU -->
+      <section id="jam-operasional" class="section-card card-blue">
+        <h3>Jam Operasional</h3>
+        <p>
+          Senin - Jumat : 16.00 - 20.00 WIB<br>
+          Sabtu : 09.00 - 12.00 WIB<br>
+          (Jam dapat disesuaikan dengan kesepakatan orang tua dan tutor.)
+        </p>
+      </section>
+    </section>
+
+    <!-- LOKASI + MAPS (UTUH) -->
+    <section id="lokasi" class="section-card">
+      <h3>Lokasi Bimbel</h3>
+      <p>
+        Jl. Mawar No.443 Kulu, Karanganyar, Pekalongan, Jawa Tengah, Indonesia 51161
+      </p>
+      <div class="maps-container">
+        <iframe
+          src="https://www.google.com/maps?q=Mugilancarsportcenter&output=embed"
+          width="100%"
+          height="300"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- KONTAK WA & IG DENGAN IKON -->
+    <section id="kontak" class="section-card">
+      <h3>Kunjungi Kami</h3>
+      <p>Silakan hubungi kami melalui WhatsApp atau Instagram berikut:</p>
+
+      <div id="kontak-links">
+        <a href="https://wa.me/6285641551793" target="_blank" class="btn-icon btn-wa">
+          <i class="fab fa-whatsapp"></i>
+          <span>WhatsApp Bimbel Ayo Belajar</span>
+        </a>
+
+        <a href="https://instagram.com/bimbelayobelajar_" target="_blank" class="btn-icon btn-ig">
+          <i class="fab fa-instagram"></i>
+          <span>Instagram Bimbel Ayo Belajar</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="bg-primary text-white text-center py-3 mt-5">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Bimbel Ayo Belajar. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

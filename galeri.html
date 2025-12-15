@@ -1,0 +1,93 @@
+ <!DOCTYPE html> 
+<html lang="id"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Galeri - Bimbel Ayo Belajar</title> 
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"> 
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script type="module" src="galeri.js"></script>
+</head> 
+
+<body> 
+  <div class="sky" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="image/newlogo.jpg" alt="Logo Bimbel Ayo Belajar" width="50" height="50"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link active" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main> 
+    <h2 style="text-align: center; margin-top: 30px; margin-bottom: 5px;">Galeri Layanan & Kegiatan</h2> 
+    <section class="galeri"> 
+      <div class="card"> 
+        <img src="image/private.jpg" alt="Suasana kelas privat" class="gambar-produk" data-nama="Suasana kelas privat"> 
+         <h2 style="text-align: center; color:#415c85">Kelas Privat</h2>
+         <p class="deskripsi">Layanan les privat dengan pendampingan satu-satu sehingga guru dapat lebih fokus pada kebutuhan dan gaya belajar setiap siswa. Cocok untuk siswa yang ingin mengejar ketertinggalan, persiapan ujian, atau butuh penjelasan materi dengan tempo yang lebih nyaman.</p> 
+      </div> 
+      <div class="card"> 
+        <img src="image/sd.jpg" alt="Suasana kelas SD" class="gambar-produk" data-nama="Suasana kelas SD"> 
+        <h2 style="text-align: center; color:#415c85">Kelas SD</h2>
+        <p class="deskripsi">Kelas bimbingan belajar untuk siswa SD dengan suasana menyenangkan dan interaktif. Materi difokuskan pada penguatan baca–tulis–hitung dan pemahaman konsep dasar agar anak lebih siap menghadapi tugas sekolah dan ujian.</p>
+      </div> 
+      <div class="card"> 
+        <img src="image/smpdiskusi.jpg" alt="Suasana kelas SMP" class="gambar-produk" data-nama="Suasana kelas SMP"> 
+        <h2 style="text-align: center; color:#415c85">Kelas SMP</h2>
+        <p class="deskripsi">Program bimbel khusus siswa SMP yang membantu memahami materi utama seperti Matematika, IPA, dan Bahasa Inggris. Dirancang untuk mendukung nilai rapor, persiapan ujian sekolah, hingga seleksi masuk SMA favorit.</p> 
+      </div> 
+      <div class="card"> 
+        <img src="image/suasana.jpg" alt="Suasana kelas SMA" class="gambar-produk" data-nama="Suasana kelas SMA"> 
+        <h2 style="text-align: center; color:#415c85">Kelas SMA</h2>
+        <p class="deskripsi">Kelas bimbel untuk siswa SMA dengan fokus pendalaman materi dan latihan soal. Sangat cocok untuk persiapan ujian sekolah, UTBK, dan seleksi masuk perguruan tinggi, dengan bimbingan tutor yang berpengalaman.</p> 
+      </div> 
+      </div> 
+      <div class="card"> 
+        <img src="image/calistung.jpg" alt="Suasana kelas calistung" class="gambar-produk" data-nama="Suasana kelas calistung"> 
+        <h2 style="text-align: center; color:#415c85">Kelas Calistung</h2>
+        <p class="deskripsi">Layanan kelas calistung (membaca, menulis, berhitung) untuk anak usia dini dengan metode bermain sambil belajar. Membantu anak mengenal huruf dan angka dengan cara yang seru, ramah, dan tidak membuat anak mudah bosan.</p> 
+      </div> 
+      </div> 
+      <div class="card"> 
+        <img src="image/IMG-20251015-WA0035.jpg" alt="Suasana kelas bimbel" class="gambar-produk" data-nama="Suasana kelas bimbel"> 
+        <h2 style="text-align: center; color: #415c85;">Kelas Bimbel Reguler</h2>
+        <p class="deskripsi">Kelas bimbel reguler dengan jumlah siswa terbatas sehingga proses belajar tetap kondusif dan terpantau. Materi disesuaikan dengan kurikulum sekolah, dilengkapi latihan soal dan evaluasi rutin agar perkembangan belajar siswa terlihat jelas.</p> 
+      </div> 
+    </section> 
+  </main> 
+
+  <footer class="bg-primary text-white text-center py-3 mt-5"> 
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Bimbel Ayo Belajar. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body> 
+</html>

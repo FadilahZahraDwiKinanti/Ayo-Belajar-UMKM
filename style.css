@@ -1,0 +1,660 @@
+/*   GAYA UMUM HALAMAN
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Background dan dasar halaman */
+body {
+  background: url("image/bg.jpg") no-repeat center top fixed;
+  background-size: cover;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color: #969ad3;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+/*  HEADER & NAVBAR
+   HERO SECTION (bagian atas halaman) */
+
+/* Judul di bagian hero */
+.hero h2 {
+  font-size: 2.5em;        /* ukuran besar untuk judul hero */
+  color: #262154;
+  font-weight: bold;
+}
+
+/* Paragraf di bagian hero */
+.hero p {
+  font-size: 25px;        
+  line-height: 1.5;       
+  color: #333333;         
+  text-align: center;     
+  max-width: 950px;       
+  margin: 10px auto 0;    
+}
+
+/* Background khusus untuk section .hero */
+.hero {
+  background: url("image/bgatasfix.jpg") center/cover no-repeat;
+  padding: 60px 0;
+  color: #2b2b2b; /* warna teks agar tetap terbaca di atas background */
+}
+
+/*TABEL*/
+/* Tabel umum */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/* Sel header & isi tabel */
+th, td {
+    border: 1px solid #000000;
+    padding: 12px;
+    text-align: left;
+    background-color: #eee;
+}
+
+/* Header tabel */
+th {
+    background-color: #eee;
+}
+/*FOOTER*/
+
+footer { 
+  background-color: #415c85; 
+  color: white; 
+  text-align: center; 
+  padding: 20px; 
+  margin-top: 40px; 
+}
+
+/*   FORM INPUT & BUTTON*/
+/* Kontainer form */
+form { 
+  max-width: 600px; 
+  margin: 0 auto; 
+  background-color: #f4f4f4; 
+  padding: 20px; 
+  border-radius: 8px; 
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+}
+
+/* Label form */
+form label { 
+  display: block; 
+  margin-bottom: 6px; 
+  font-weight: bold; 
+  color: #333; 
+}
+
+/* Input teks, email, textarea, dan select */
+form input[type="text"], 
+form input[type="email"], 
+form textarea, 
+form select { 
+  width: 100%; 
+  padding: 10px; 
+  border: 1px solid #bbb; 
+  border-radius: 5px; 
+  margin-bottom: 15px; 
+  font-size: 1rem; 
+}
+
+/* Checkbox form */
+form input[type="checkbox"] { 
+  margin-right: 5px; 
+}
+
+/* Tombol submit & reset */
+form button[type="submit"],
+form button[type="reset"] { 
+  background-color: #415c85; 
+  color: white; 
+  border: none; 
+  padding: 10px 20px; 
+  font-size: 1rem; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  transition: background 0.3s ease; 
+}
+
+/* Hover untuk tombol submit & reset */
+form button[type="submit"]:hover,
+form button[type="reset"]:hover { 
+  background-color: #7198d3; 
+}
+
+/* GAMBAR & CARD UMUM*/
+
+/* Pengaturan gambar supaya responsif dan ada efek card */
+img { 
+  max-width: 100%; 
+  height: auto; 
+  display: block; 
+  margin: 10px auto; 
+  border-radius: 10px; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+
+/* GALERI / CARD (VERSI KEDUA – MENGGANTIKAN YANG ATAS)*/
+/* Catatan: .galeri & .card di bawah ini akan override sebagian aturan di atas */
+
+/* Versi flexbox untuk galeri */
+.galeri { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 20px; 
+  justify-content: center; 
+  align-items: flex-start;
+  padding: 20px; 
+} 
+ 
+/* Card untuk item galeri */
+.card { 
+  flex: 1 1 250px; 
+  max-width: 300px; 
+  background-color: #fff; 
+  border: 1px solid #ccc; 
+  border-radius: 10px; 
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1); 
+  overflow: hidden; 
+  text-align: left; 
+  padding: 10px; 
+} 
+
+.galeri .card h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 14px 8px 8px;
+  text-align: center;
+  color: #415c85;
+}
+
+ 
+/* Gambar di dalam card galeri */
+.card img { 
+  width: 100%; 
+  height: auto; 
+  border-bottom: 1px solid #ddd; 
+} 
+ 
+/* RESPONSIVE (LAYAR KECIL) */
+
+@media (max-width: 768px) { 
+  .galeri { 
+    flex-direction: column; 
+    align-items: center; 
+  } 
+  .card { 
+    max-width: 90%;
+  }
+}
+
+/* CONTAINER UTAMA */
+
+/* Pembatas lebar konten agar tidak terlalu melebar */
+.container { 
+  max-width: 1000px; 
+  margin: 0 auto; 
+  padding: 0 20px; 
+  text-align: center;
+} 
+ 
+/* NAVBAR STICKY & LOGO*/
+
+/* Area nav sticky di atas saat discroll */
+nav { 
+  background-color: #9acdf4; 
+  position: sticky; 
+  top: 0; 
+  z-index: 1000; 
+  border-bottom: 1px solid #eee; 
+} 
+
+/* List menu nav (dipakai di navbar Bootstrap) */
+nav ul { 
+  list-style: none; 
+  padding: 0; 
+  display: flex; 
+  justify-content: center; 
+  gap: 20px; 
+} 
+
+/* Link nav */
+nav ul li a { 
+  text-decoration: none; 
+  color: white; 
+  font-weight: bold; 
+} 
+
+/* SECTION KEUNGGULAN & TESTIMONI */
+
+.keunggulan, .testimoni { 
+  padding: 40px 0; 
+} 
+ 
+/* Card khusus testimoni */
+/* Wrapper daftar testimoni (jadi grid, bisa banyak card) */
+/*WRAPPER TESTIMONI (tetap grid) */
+.testimoni-list {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 900px;        /* biar nggak terlalu melebar */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Kartu testimoni dasar */
+.testimoni .card {
+  border-radius: 14px;
+  padding: 18px 20px 16px;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.08);
+  text-align: left;
+  position: relative;
+  min-height: 140px;
+  border: none;
+}
+
+/* Selang-seling warna kartu */
+/* Kartu ke-1,3,5,... */
+.testimoni .card:nth-child(odd) {
+  background: #ffffff;
+  border-top: 4px solid #415c85;
+}
+
+/* Kartu ke-2,4,6,... */
+.testimoni .card:nth-child(even) {
+  background: #f3f7ff;          /* biru muda lembut */
+  border-top: 4px solid #9acdf4;
+}
+
+/* Icon kutip besar */
+.testimoni .card::before {
+  content: "“";
+  position: absolute;
+  top: -12px;
+  left: 12px;
+  font-size: 48px;
+  color: rgba(65, 92, 133, 0.18);
+}
+
+/* Isi teks */
+.testimoni .card p {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Nama & keterangan orang */
+.testimoni .testi-nama {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #000000;
+  font-size: 0.9rem;
+}
+
+.testimoni .testi-nama span {
+  font-weight: 400;
+  color: #000000;
+  font-size: 0.85rem;
+}
+
+/* Hover dikit biar hidup */
+.testimoni .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 26px rgba(0,0,0,0.14);
+  transition: 0.25s ease;
+}
+
+/* KARTU PRESTASI (SLIDER) */
+
+/* Wrapper carousel horizontal prestasi */
+.prestasi .carousel{
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 16px 8px 28px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Scrollbar carousel */
+.prestasi .carousel::-webkit-scrollbar{ height: 8px }
+.prestasi .carousel::-webkit-scrollbar-thumb{
+  background: rgba(0,0,0,.15);
+  border-radius: 20px;
+}
+
+/* Card prestasi di dalam carousel */
+.prestasi .card{
+  flex: 0 0 280px;
+  scroll-snap-align: center;
+  background: #ffffffcc;              /* semi-transparan di atas background */
+  backdrop-filter: blur(2px);         /* efek kaca (glassmorphism tipis) */
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(0,0,0,.12);
+  transition: transform .28s ease, box-shadow .28s ease;
+}
+
+/* Gambar di card prestasi */
+.prestasi .card img{
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+/* Judul card prestasi */
+.prestasi .card h3{ 
+  margin: 10px 14px 4px; 
+  color:#3f5cb6; 
+}
+
+/* Deskripsi card prestasi */
+.prestasi .card p{  
+  margin: 0 14px 16px; 
+  color:#4a5568; 
+  font-size: 15px; 
+}
+
+/* Efek zoom lembut saat kartu aktif / di tengah */
+.prestasi .card.active{
+  transform: scale(1.08);
+  box-shadow: 0 14px 32px rgba(0,0,0,.18);
+}
+
+/* Judul Testimoni */
+.testimoni h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.hover-aktif {
+  transform: scale(1.05);
+  transition: 0.3s;
+  filter: brightness(1.1);
+}
+
+.card .deskripsi {
+  margin-top: 10px;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.35s ease, opacity 0.25s ease;
+}
+
+.card.show-desc .deskripsi {
+  max-height: 240px;
+  opacity: 1;
+}
+
+/* === KEUNGGULAN GRID LAYOUT === */
+.keunggulan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.keunggulan-item {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.keunggulan-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.keunggulan-item h3 {
+  color: #415c85;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.keunggulan-item p {
+  color: #666;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* === LAYANAN GRID (PRODUK PAGE) === */
+.layanan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin: 30px auto;
+  max-width: 1000px;
+}
+
+.layanan-item {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.layanan-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.layanan-item h4 {
+  color: #415c85;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.layanan-item p {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .layanan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Blok audio & video */
+.media-section {
+  max-width: 500px;        /* lebar konten */
+  margin: 40px auto;       /* AUTO = ketengah horizontal */
+  text-align: center;      /* teks judul & subtitle di tengah */
+}
+
+/* Judul & subjudul */
+.media-section h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color:#415c85
+}
+
+.media-subtitle {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+/* Audio player */
+.media-section audio {
+  width: 100%;
+}
+
+/* Daftar video: disusun VERTIKAL */
+.video-list {
+  display: flex;
+  flex-direction: column;  /* bikin vertikal */
+  gap: 20px;               /* jarak antar video */
+}
+
+/* Tampilan video */
+.video-list video {
+  width: 100%;             /* full lebar container */
+  border-radius: 22px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* TENTANG */
+/* Layout utama konten */
+main {
+  max-width: 960px;
+  margin: 20px auto 40px;
+  padding: 0 16px;
+}
+
+/* Kartu umum */
+.section-card {
+  background: #ffffff;
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Profil di tengah */
+.center-text {
+  text-align: center;
+}
+
+/* Judul visi & misi di tengah */
+#visi-misi h3 {
+  text-align: center;
+}
+
+/* Jarak antar teks */
+.section-card h2,
+.section-card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.section-card p {
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.section-card ul,
+.section-card ol {
+  padding-left: 20px;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+/* Wrapper 2 kolom (layanan-metode & info-jam) */
+.two-column {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  /* jangan jadi kartu */
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin-bottom: 20px;
+}
+
+/* Kartu di dalam 2 kolom */
+.two-column .section-card {
+  flex: 1 1 300px;
+  margin-bottom: 0;
+}
+
+/* Kartu biru & putih */
+.card-blue {
+  background: #415c85;        /* biru */
+  color: #ffffff;
+}
+
+.card-white {
+  background: #ffffff;
+  color: #111827;
+}
+
+/* Biar teks list di kartu biru tetap putih */
+.card-blue h3,
+.card-blue p,
+.card-blue li,
+.card-blue strong {
+  color: #ffffff;
+}
+
+/* Maps rounded */
+.maps-container {
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.maps-container iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+/* Tombol kontak (WA & IG) */
+#kontak-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-icon i {
+  font-size: 18px;
+}
+
+/* WA hijau, IG pink */
+.btn-wa {
+  background: #25d366;
+  color: #ffffff;
+}
+
+.btn-ig {
+  background: #e1306c;
+  color: #ffffff;
+}
+
+.btn-icon:hover {
+  opacity: 0.9;
+}
+
+/* Responsif HP: tumpuk vertikal */
+@media (max-width: 768px) {
+  main {
+    margin-top: 10px;
+  }
+
+  .two-column {
+    flex-direction: column;
+  }
+}

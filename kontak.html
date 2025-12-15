@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kontak</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="image/newlogo.jpg" alt="Logo Bimbel Ayo Belajar" width="50" height="50"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link active" href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <main>
+  <h1 style="text-align: center; font-size: 1.8rem;">Form Kontak</h1>
+  <h2 style="text-align: center; font-size: 1.2rem;">Isi formulir dibawah ini untuk menghubungi kami </h2>
+
+  <form id="formKontak" action="#" method="post" novalidate style="max-width: 800px; padding: 30px;">
+    <label for="nama">Nama:</label><br>
+    <input type="text" id="nama" name="nama" required /><br>
+    <span class="error" id="errorNamaKontak" style="color: red; font-size: 0.9rem;"></span><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required /><br>
+    <span class="error" id="errorEmailKontak" style="color: red; font-size: 0.9rem;"></span><br>
+
+    <label for="hp">Nomor HP:</label><br>
+    <input type="tel" id="hp" name="hp" inputmode="numeric" pattern="^[0-9]{10,14}$" maxlength="14" placeholder="08xxxxxxxxxx" required /><br>
+    <small>Hanya angka, 10–14 digit.</small><br>
+    <span class="error" id="errorHp" style="color: red; font-size: 0.9rem;"></span><br>
+
+    <label for="kategori">Kategori Pesan:</label><br>
+    <select id="kategori" name="kategori">
+      <option value="umum">Umum</option>
+      <option value="produk">Produk</option>
+      <option value="kerjasama">Kerja Sama</option>
+    </select><br><br>
+
+    <label for="pesan">Pesan:</label><br>
+    <textarea id="pesan" name="pesan" rows="5" cols="30" required></textarea><br>
+    <span class="error" id="errorPesan" style="color: red; font-size: 0.9rem;"></span><br>
+
+    <input type="checkbox" id="langganan" name="langganan" value="ya">
+    <label for="langganan">Saya ingin menerima newsletter</label><br><br>
+
+    <button type="submit">Kirim</button>
+    <button type="button" id="btnClear">Clear Data</button>
+  </form>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const form = document.getElementById("formKontak");
+      const nama = document.getElementById("nama");
+      const email = document.getElementById("email");
+      const hp = document.getElementById("hp");
+      const pesan = document.getElementById("pesan");
+      const langganan = document.getElementById("langganan");
+      const btnClear = document.getElementById("btnClear");
+
+      const errorNama = document.getElementById("errorNamaKontak");
+      const errorEmail = document.getElementById("errorEmailKontak");
+      const errorHp = document.getElementById("errorHp");
+      const errorPesan = document.getElementById("errorPesan");
+
+      // Validasi realtime - Nama
+      nama.addEventListener("blur", function () {
+        if (nama.value.trim().length < 3) {
+          errorNama.textContent = "Nama minimal 3 karakter.";
+        } else {
+          errorNama.textContent = "";
+        }
+      });
+
+      nama.addEventListener("input", function () {
+        if (nama.value.trim().length >= 3) {
+          errorNama.textContent = "";
+        }
+      });
+
+      // Validasi realtime - Email
+      email.addEventListener("blur", function () {
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email.value.trim())) {
+          errorEmail.textContent = "Format email tidak valid.";
+        } else {
+          errorEmail.textContent = "";
+        }
+      });
+
+      email.addEventListener("input", function () {
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (emailPattern.test(email.value.trim())) {
+          errorEmail.textContent = "";
+        }
+      });
+
+      // Validasi realtime - HP (hanya angka)
+      hp.addEventListener("input", function () {
+        hp.value = hp.value.replace(/[^0-9]/g, "");
+        if (hp.value.length >= 10 && hp.value.length <= 14) {
+          errorHp.textContent = "";
+        } else if (hp.value.length > 0) {
+          errorHp.textContent = "Nomor HP harus 10-14 digit.";
+        }
+      });
+
+      hp.addEventListener("blur", function () {
+        if (hp.value.length < 10 || hp.value.length > 14) {
+          errorHp.textContent = "Nomor HP harus 10-14 digit angka.";
+        } else {
+          errorHp.textContent = "";
+        }
+      });
+
+      // Validasi realtime - Pesan
+      pesan.addEventListener("blur", function () {
+        if (pesan.value.trim().length < 10) {
+          errorPesan.textContent = "Pesan minimal 10 karakter.";
+        } else {
+          errorPesan.textContent = "";
+        }
+      });
+
+      pesan.addEventListener("input", function () {
+        if (pesan.value.trim().length >= 10) {
+          errorPesan.textContent = "";
+        }
+      });
+
+      // Alert saat checkbox langganan diubah
+      langganan.addEventListener("change", function () {
+        if (langganan.checked) {
+          alert("Kamu sekarang berlangganan newsletter");
+        } else {
+          alert("Kamu berhenti berlangganan newsletter");
+        }
+      });
+
+      // Submit form
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        // Validasi final
+        let valid = true;
+
+        if (nama.value.trim().length < 3) {
+          errorNama.textContent = "Nama minimal 3 karakter.";
+          valid = false;
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email.value.trim())) {
+          errorEmail.textContent = "Format email tidak valid.";
+          valid = false;
+        }
+
+        if (hp.value.length < 10 || hp.value.length > 14) {
+          errorHp.textContent = "Nomor HP harus 10-14 digit angka.";
+          valid = false;
+        }
+
+        if (pesan.value.trim().length < 10) {
+          errorPesan.textContent = "Pesan minimal 10 karakter.";
+          valid = false;
+        }
+
+        if (!valid) return;
+
+        // Alert sukses dengan nama
+        alert("Pesan " + nama.value.trim() + " sudah berhasil dikirim");
+        form.reset();
+        errorNama.textContent = "";
+        errorEmail.textContent = "";
+        errorHp.textContent = "";
+        errorPesan.textContent = "";
+      });
+
+      // Tombol Clear Data
+      btnClear.addEventListener("click", function () {
+        form.reset();
+        errorNama.textContent = "";
+        errorEmail.textContent = "";
+        errorHp.textContent = "";
+        errorPesan.textContent = "";
+      });
+    });
+  </script>
+  </main>
+
+  <footer class="bg-primary text-white text-center py-3 mt-5">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Bimbel Ayo Belajar. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bimbel Ayo Belajar - Pilihan Kelas</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="image/newlogo.jpg" alt="Logo Bimbel Ayo Belajar" width="50" height="50"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link active" href="produk.html">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <main>
+    <h2 style="text-align: center;">Paket Bimbingan Belajar</h2>
+    <p>Berikut daftar paket bimbingan belajar yang kami sediakan:</p>
+
+    <table border="1" cellspacing="0" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Paket</th>
+          <th>Durasi</th>
+          <th>Harga</th>
+          <th>Jenis Kelas</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>TK B (Calistung)</td>
+          <td>1 Jam</td>
+          <td>Rp 150.000/bulan</td>
+          <td rowspan="4" style="vertical-align: top; background-color:#eee;">
+            Privat
+          </td>
+        </tr>
+        <tr>
+          <td>SD (Semua Mapel)</td>
+          <td>1 Jam</td>
+          <td>Rp 180.000/bulan</td>
+        </tr>
+        <tr>
+          <td>SMP (Semua Mapel)</td>
+          <td>1,5 Jam</td>
+          <td>Rp 200.000/bulan</td>
+        </tr>
+        <tr>
+          <td>SMA (Semua Mapel)</td>
+          <td>2 Jam</td>
+          <td>Rp 250.000/bulan</td>
+        </tr>
+        <tr>
+          <td>TK B (Calistung)</td>
+          <td>1 Jam</td>
+          <td>Rp 120.000/bulan</td>
+          <td rowspan="4" style="vertical-align: top; background-color:#eee;">
+            Reguler
+          </td>
+        </tr>
+        <tr>
+          <td>SD (Semua Mapel)</td>
+          <td>1,5 Jam</td>
+          <td>Rp 150.000/bulan</td>
+        </tr>
+        <tr>
+          <td>SMP (Semua Mapel)</td>
+          <td>1,5 Jam</td>
+          <td>Rp 170.000/bulan</td>
+        </tr>
+        <tr>
+          <td>SMA (Semua Mapel)</td>
+          <td>2 Jam</td>
+          <td>Rp 200.000/bulan</td>
+        </tr>
+        <tr>
+          <td>TK B (Calistung)</td>
+          <td>1 Jam</td>
+          <td>Rp 200.000/bulan</td>
+          <td rowspan="4" style="vertical-align: top; background-color:#eee;">
+            Home Visit
+          </td>
+        </tr>
+        <tr>
+          <td>SD (Semua Mapel)</td>
+          <td>1,5 Jam</td>
+          <td>Rp 230.000/bulan</td>
+        </tr>
+        <tr>
+          <td>SMP (Semua Mapel)</td>
+          <td>1,5 Jam</td>
+          <td>Rp 250.000/bulan</td>
+        </tr>
+        <tr>
+          <td>SMA (Semua Mapel)</td>
+          <td>2 Jam</td>
+          <td>Rp 300.000/bulan</td>
+        </tr>
+        <tr>
+          <td colspan="4" style="text-align: center; background-color:#415c85; color:#fff;">
+            Jadwal tersedia siang, sore, dan malam
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 style="text-align: center;">Profil Layanan</h3>
+    <div class="layanan-grid">
+      <div class="layanan-item"> 
+        <img src="image/gururamai.jpg" alt="Kelas Reguler" />
+        <h4>Kelas Reguler</h4>
+        <p>
+          Pembelajaran berkelompok dengan jumlah siswa terbatas. Suasana belajar kondusif dengan materi terstruktur sesuai kurikulum sekolah.
+        </p>
+      </div>
+      <div class="layanan-item"> 
+        <img src="image/privatproduk.jpg" alt="Home Visit" />
+        <h4>Kelas Privat</h4>
+        <p>
+          Layanan les privat di rumah siswa dengan jadwal fleksibel. Kenyamanan belajar maksimal tanpa perlu keluar rumah.
+          
+        </p>
+      </div>
+      <div class="layanan-item"> 
+        <img src="image/grupproduk.jpg" alt="Kelas Privat" />
+        <h4>Home Visit</h4>
+        <p>
+           Bimbingan belajar maksimal 3 siswa dengan tutor berpengalaman. Fokus penuh pada kebutuhan dan gaya belajar siswa secara personal.
+      </div>
+    </div>
+
+    <!-- TUGAS 2: Percabangan (Kategori Usia) -->
+    <h3>Kategori Usia Pelanggan</h3>
+    <div id="cek-usia">
+      <input type="number" id="usiaInput" placeholder="Masukkan usia" />
+      <button id="btnUsia">Cek</button>
+      <p>Hasil: <strong id="usiaHasil">-</strong></p>
+    </div>
+
+    <!-- TUGAS 3: Perulangan (Testimoni dinamis) -->
+    <h3>Testimoni</h3>
+    <ul id="testimoni-list"></ul>
+
+    <!-- TUGAS 4: Fungsi (hitungTotal) + Form sederhana -->
+    <h3 style="text-align: center;">Form Pemesanan</h3>
+    <form id="formOrder">
+      <label for="namaPaket">Pilih Paket:</label><br>
+      <select id="namaPaket" required>
+        <option value="">-- Pilih Paket --</option>
+        <option value="TK B Privat" data-harga="150000">TK B (Calistung) - Privat - Rp 150.000/bulan</option>
+        <option value="SD Privat" data-harga="180000">SD (Semua Mapel) - Privat - Rp 180.000/bulan</option>
+        <option value="SMP Privat" data-harga="200000">SMP (Semua Mapel) - Privat - Rp 200.000/bulan</option>
+        <option value="SMA Privat" data-harga="250000">SMA (Semua Mapel) - Privat - Rp 250.000/bulan</option>
+        <option value="TK B Reguler" data-harga="120000">TK B (Calistung) - Reguler - Rp 120.000/bulan</option>
+        <option value="SD Reguler" data-harga="150000">SD (Semua Mapel) - Reguler - Rp 150.000/bulan</option>
+        <option value="SMP Reguler" data-harga="170000">SMP (Semua Mapel) - Reguler - Rp 170.000/bulan</option>
+        <option value="SMA Reguler" data-harga="200000">SMA (Semua Mapel) - Reguler - Rp 200.000/bulan</option>
+        <option value="TK B Home Visit" data-harga="200000">TK B (Calistung) - Home Visit - Rp 200.000/bulan</option>
+        <option value="SD Home Visit" data-harga="230000">SD (Semua Mapel) - Home Visit - Rp 230.000/bulan</option>
+        <option value="SMP Home Visit" data-harga="250000">SMP (Semua Mapel) - Home Visit - Rp 250.000/bulan</option>
+        <option value="SMA Home Visit" data-harga="300000">SMA (Semua Mapel) - Home Visit - Rp 300.000/bulan</option>
+      </select><br><br>
+      <label for="jumlah">Jumlah Bulan:</label><br>
+      <input type="number" id="jumlah" placeholder="Jumlah bulan (mis. 2)" min="1" required /><br><br>
+      <button type="submit">Pesan</button>
+      <p style="text-align: left; margin-top: 10px;">Total: <strong id="total-belanja">Rp 0</strong></p>
+    </form>
+
+    <section class="media-section">
+      <h2 style="text-align: center;">Dengarkan Cerita Kami</h2>
+      <p class="media-subtitle">Nikmati cerita singkat tentang layanan kami.</p>
+      <audio controls>
+        <source src="audio/musik.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+    </section>
+
+    <section class="media-section">
+      <h2 style="text-align: center;">Lihat Video Kami</h2>
+      <p class="media-subtitle">Lihat bagaimana kami bekerja dan melayani Anda.</p>
+
+      <div class="video-list">
+        <video controls>
+          <source src="video/diskusidenganguru.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+          <source src="video/diskusiSMP.mp4" type="video/mp4">
+        </video>
+
+  </div>
+</section>
+
+    <h3 style="text-align: center;">Daftar Wishlist Produk</h3>
+
+    <form>
+      <input type="text" id="produkInput" placeholder="Nama produk..." />
+      <p>Preview: <span id="previewProduk"></span></p>
+      <button id="tambahBtn">Tambah Produk</button>
+    </form>
+
+    <ul id="daftarProduk"></ul>
+
+    <hr />
+
+    <label for="temaSelect">Pilih Tema Warna: </label>
+    <select id="temaSelect">
+      <option value="white">Putih</option>
+      <option value="lightblue">Biru Muda</option>
+      <option value="lightyellow">Kuning Muda</option>
+    </select>
+
+  </main>
+
+  <footer class="bg-primary text-white text-center py-3 mt-5">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Bimbel Ayo Belajar. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Script penambahan tugas (dengan gaya yang sama seperti referensi) -->
+  <script>
+    // TUGAS 2: Percabangan kategori usia
+    function kategoriUsia(usia) {
+      if (usia < 13) return "Anak-anak";
+      else if (usia >= 13 && usia <= 17) return "Remaja";
+      else if (usia >= 18 && usia <= 60) return "Dewasa";
+      else return "Lansia";
+    }
+    document.getElementById("btnUsia").addEventListener("click", function () {
+      const u = parseInt(document.getElementById("usiaInput").value, 10);
+      document.getElementById("usiaHasil").textContent =
+        (isNaN(u) || u < 0) ? "Usia tidak valid" : kategoriUsia(u);
+    });
+
+    // TUGAS 3: Perulangan testimoni (array + forEach)
+    let testimoni = [
+      "Anak saya lebih semangat belajar — Ibu Rina",
+      "Tutornya sabar dan jelas — Pak Dedi",
+      "Nilai rapor naik — Bu Nisa",
+      "Jadwal fleksibel — Fajar (SMP)",
+      "Materi mudah dipahami — Lala (SD)"
+    ];
+    testimoni.forEach(function(item) {
+      let li = document.createElement("li");
+      li.textContent = item;
+      document.getElementById("testimoni-list").appendChild(li);
+    });
+
+    // TUGAS 4: Fungsi hitungTotal + pakai saat form dikirim
+    function hitungTotal(harga, jumlah) {
+      return harga * jumlah;
+    }
+
+    // Auto-update total saat paket atau jumlah berubah
+    const paketSelect = document.getElementById("namaPaket");
+    const jumlahInput = document.getElementById("jumlah");
+    const totalBelanja = document.getElementById("total-belanja");
+
+    function updateTotal() {
+      const selectedOption = paketSelect.options[paketSelect.selectedIndex];
+      const harga = parseInt(selectedOption.getAttribute("data-harga") || 0);
+      const jumlah = parseInt(jumlahInput.value) || 0;
+      
+      if (harga > 0 && jumlah > 0) {
+        const total = hitungTotal(harga, jumlah);
+        totalBelanja.textContent = "Rp " + total.toLocaleString("id-ID");
+      } else {
+        totalBelanja.textContent = "Rp 0";
+      }
+    }
+
+    paketSelect.addEventListener("change", updateTotal);
+    jumlahInput.addEventListener("input", updateTotal);
+
+    document.getElementById("formOrder").addEventListener("submit", function(e){
+      e.preventDefault();
+      const selectedOption = paketSelect.options[paketSelect.selectedIndex];
+      const nama = selectedOption.value;
+      const harga = parseInt(selectedOption.getAttribute("data-harga") || 0);
+      const jumlah = parseInt(jumlahInput.value, 10);
+
+      if (!nama || harga <= 0 || isNaN(jumlah) || jumlah <= 0) {
+        alert("Semua kolom wajib diisi dengan benar.");
+        return;
+      }
+      
+      const total = hitungTotal(harga, jumlah);
+      alert("Pemesanan berhasil dikirim!\nPaket: " + nama +
+            "\nTotal: Rp " + total.toLocaleString("id-ID"));
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const produkInput = document.getElementById("produkInput");
+      const tambahBtn = document.getElementById("tambahBtn");
+      const daftarProduk = document.getElementById("daftarProduk");
+      const previewProduk = document.getElementById("previewProduk");
+      const temaSelect = document.getElementById("temaSelect");
+      const mainSection = document.querySelector("main");
+
+      if (mainSection) {
+        mainSection.style.transition = "background-color 0.3s ease";
+      }
+
+      // Event 1: Tambah Produk ke daftar (click)
+      tambahBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        const namaProduk = produkInput.value.trim();
+        if (namaProduk !== "") {
+          const li = document.createElement("li");
+          li.textContent = namaProduk;
+
+          // Tambahkan Event Hover (mouseover & mouseout)
+          li.addEventListener("mouseover", () =>
+            li.style.backgroundColor = "#e0e0e0"
+          );
+          li.addEventListener("mouseout", () => (li.style.backgroundColor = ""));
+
+          // Tambahkan Event Hapus (dblclick)
+          li.addEventListener("dblclick", () => {
+            if (confirm("Yakin ingin menghapus produk ini?")) {
+              li.remove();
+            }
+          });
+
+          daftarProduk.appendChild(li);
+          produkInput.value = "";
+          previewProduk.textContent = "";
+        }
+      });
+
+      // Event 2: Preview input secara langsung (keyup)
+      produkInput.addEventListener("keyup", function () {
+        previewProduk.textContent = produkInput.value;
+      });
+
+      // Event 3: Ubah tema background (change)
+      temaSelect.addEventListener("change", function () {
+        const target = mainSection || document.body;
+        target.style.backgroundColor = temaSelect.value;
+      });
+    });
+  </script>
+</body>
+</html>
